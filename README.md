@@ -69,7 +69,7 @@ Testing
 Unit tests are included with JUnit 5.
 
 Clone Repository
-git clone github.com/maa-z?tab=packages&repo_name=passwordValidationMaven
+git clone https://github.com/maa-z/passwordValidationMaven
 cd passwordValidationMaven
 
 Build
